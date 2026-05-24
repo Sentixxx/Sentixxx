@@ -15,7 +15,6 @@
 
 <p align="center">
   <a href="https://blog.sentixx.top"><img src="https://img.shields.io/badge/Blog-2563eb?style=flat&logo=hexo&logoColor=white" alt="Blog" /></a>
-  <a href="https://github.com/Sentixxx"><img src="https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:senticx@foxmail.com"><img src="https://img.shields.io/badge/Email-2563eb?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/moesin-lab"><img src="https://img.shields.io/badge/moesin--lab-111827?style=flat&logo=github&logoColor=white" alt="moesin-lab" /></a>
 </p>
