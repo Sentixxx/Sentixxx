@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Backend+%2F+AI+%2F+DevTools;Making+AI+agents+reviewable%2C+not+just+productive." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&height=60&lines=Backend+%2F+AI+%2F+DevTools;I+make+bots+write+code%2C+so+I+don't+have+to" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -29,8 +29,7 @@
 
 I build local-first infrastructure around AI coding agents.
 
-My current work focuses on turning Claude Code / Codex-style CLIs from one-off terminal tools into observable, bounded, testable engineering systems: runtime daemons, protocol contracts, sandboxed environments, IM control surfaces, and
-self-hosted knowledge workflows.
+My current work focuses on turning Claude Code / Codex-style CLIs from one-off terminal tools into observable, bounded, testable engineering systems: runtime daemons, protocol contracts, sandboxed environments, IM control surfaces, and self-hosted knowledge workflows.
 
 I use coding agents heavily. The interesting part is not making them produce more code, but making their work reviewable, integrated, and maintainable.
 
@@ -85,13 +84,6 @@ I use coding agents heavily. The interesting part is not making them produce mor
 
 ---
 
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sentixxx&show_icons=true&hide_border=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sentixxx&layout=compact&hide_border=true&theme=tokyonight" height="150" />
-</p>
-
-
-<p align="center">
-  <sub>Local-first tools. Agent runtimes. Self-hosted workflows.</sub>
+  <sub>Building the infrastructure I want around local coding agents.</sub>
 </p>
