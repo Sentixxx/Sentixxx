@@ -14,28 +14,26 @@
 </p>
 
 <p align="center">
-  <a href="https://blog.sentixx.top">Blog</a>
-  ·
-  <a href="https://github.com/Sentixxx">GitHub</a>
-  ·
-  <a href="mailto:senticx@foxmail.com">Email</a>
-  ·
-  <a href="https://github.com/moesin-lab">moesin-lab</a>
+  <a href="https://blog.sentixx.top"><img src="https://img.shields.io/badge/Blog-2563eb?style=flat&logo=hexo&logoColor=white" alt="Blog" /></a>
+  <a href="https://github.com/Sentixxx"><img src="https://img.shields.io/badge/GitHub-111827?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:senticx@foxmail.com"><img src="https://img.shields.io/badge/Email-2563eb?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/moesin-lab"><img src="https://img.shields.io/badge/moesin--lab-111827?style=flat&logo=github&logoColor=white" alt="moesin-lab" /></a>
 </p>
 
 ---
 
-### About
+### 🧩 About
 
 I build local-first infrastructure around AI coding agents.
 
-My current work focuses on turning Claude Code / Codex-style CLIs from one-off terminal tools into observable, bounded, testable engineering systems: runtime daemons, protocol contracts, sandboxed environments, IM control surfaces, and self-hosted knowledge workflows.
+My current work focuses on turning Claude Code / Codex-style CLIs from one-off terminal tools into observable, bounded, testable engineering systems: runtime daemons, protocol contracts, sandboxed environments, IM control surfaces, and
+self-hosted knowledge workflows.
 
 I use coding agents heavily. The interesting part is not making them produce more code, but making their work reviewable, integrated, and maintainable.
 
 ---
 
-### Current Focus
+### 🔭 Current Focus
 
 <table>
   <tr>
@@ -77,7 +75,7 @@ I use coding agents heavily. The interesting part is not making them produce mor
 
 ---
 
-### Small Tools
+### 🛠 Small Tools
 
 - [`hexo-obsidian-link-converter`](https://github.com/Sentixxx/hexo-obsidian-link-converter) — converts Obsidian-style wiki links into Hexo permalinks.
 - MTG/card tooling experiments — custom card generation, image resources, and print workflows.
