@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&height=60&lines=Backend+%2F+AI+%2F+DevTools;I+make+bots+write+code%2C+so+I+don't+have+to" alt="Typing SVG" /></a>
-</p>
-
-<p align="center">
   <code>AI Coding Agents</code>
   <code>Local Runtime</code>
   <code>Developer Tooling</code>
@@ -21,7 +17,7 @@
 
 ---
 
-### 🧩 About
+### About
 
 I build local-first infrastructure around AI coding agents.
 
@@ -58,17 +54,6 @@ I use coding agents heavily. The interesting part is not making them produce mor
       </p>
       <a href="https://github.com/moesin-lab/agent-sandbox">View project →</a>
     </td>
-    <td width="33%">
-      <h3>Zflow</h3>
-      <p>Self-hosted RSS reader with LLM-assisted reading workflows.</p>
-      <p>
-        <code>Go</code>
-        <code>SQLite</code>
-        <code>React</code>
-        <code>LLM</code>
-      </p>
-      <a href="https://github.com/Sentixxx/Zflow">View project →</a>
-    </td>
   </tr>
 </table>
 
@@ -80,7 +65,3 @@ I use coding agents heavily. The interesting part is not making them produce mor
 - MTG/card tooling experiments — custom card generation, image resources, and print workflows.
 
 ---
-
-<p align="center">
-  <sub>Building the infrastructure I want around local coding agents.</sub>
-</p>
